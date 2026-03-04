@@ -161,7 +161,7 @@
         }
       </LaunchImageStyle>
 
-      <Style src="skins:LateNightMinPASS/style_palemoon.qss"/>
+      <Style src="skins:LateNight/style_palemoon.qss"/>
 
       <SetVariable name="BtnScheme">palemoon</SetVariable>
       <SetVariable name="KnobScheme">palemoon</SetVariable>
@@ -293,7 +293,7 @@
         }
       </LaunchImageStyle>
 
-      <Style src="skins:LateNightMinPASS/style_classic.qss"/>
+      <Style src="skins:LateNight/style_classic.qss"/>
 
       <SetVariable name="BtnScheme">classic</SetVariable>
       <SetVariable name="KnobScheme">classic</SetVariable>
@@ -346,7 +346,7 @@
   </Schemes>
 
   <ObjectName>Mixxx</ObjectName>
-  <Style src="skins:LateNightMinPASS/style.qss"
+  <Style src="skins:LateNight/style.qss"
          src-linux="skins:default-menu-styles-linux.qss"
          src-windows="skins:default-menu-styles-windows.qss"/>
   <!-- MinimumSize should not be an exact monitor resolution. There needs
@@ -365,7 +365,7 @@
     <SingletonDefinition>
       <ObjectName>Deck1_Src</ObjectName>
       <Children>
-      <Template src="skins:LateNightMinPASS/decks/deck.xml">
+      <Template src="skin:decks/deck.xml">
         <SetVariable name="ChanNum">1</SetVariable>
         <SetVariable name="DeckGroup">12</SetVariable>
         <SetVariable name="SignalColor"><Variable name="SignalColor_12"/></SetVariable>
@@ -377,7 +377,7 @@
     <SingletonDefinition>
       <ObjectName>Deck2_Src</ObjectName>
       <Children>
-        <Template src="skins:LateNightMinPASS/decks/deck.xml">
+        <Template src="skin:decks/deck.xml">
           <SetVariable name="ChanNum">2</SetVariable>
           <SetVariable name="DeckGroup">12</SetVariable>
           <SetVariable name="SignalColor"><Variable name="SignalColor_12"/></SetVariable>
@@ -389,7 +389,7 @@
     <SingletonDefinition>
       <ObjectName>Deck3_Src</ObjectName>
       <Children>
-      <Template src="skins:LateNightMinPASS/decks/deck.xml">
+      <Template src="skin:decks/deck.xml">
         <SetVariable name="ChanNum">3</SetVariable>
         <SetVariable name="DeckGroup">34</SetVariable>
         <SetVariable name="SignalColor"><Variable name="SignalColor_34"/></SetVariable>
@@ -401,7 +401,7 @@
     <SingletonDefinition>
       <ObjectName>Deck4_Src</ObjectName>
       <Children>
-      <Template src="skins:LateNightMinPASS/decks/deck.xml">
+      <Template src="skin:decks/deck.xml">
         <SetVariable name="ChanNum">4</SetVariable>
         <SetVariable name="DeckGroup">34</SetVariable>
         <SetVariable name="SignalColor"><Variable name="SignalColor_34"/></SetVariable>
@@ -410,19 +410,19 @@
       </Children>
     </SingletonDefinition>
 
-    <Template src="skins:LateNightMinPASS/mixer/singletons.xml"/>
+    <Template src="skins:LateNight/mixer/singletons.xml"/>
 
     <SingletonDefinition>
       <ObjectName>LibrarySingleton</ObjectName>
       <Children>
-        <Template src="skins:LateNightMinPASS/library.xml"/>
+        <Template src="skins:LateNight/library.xml"/>
       </Children>
     </SingletonDefinition>
 
     <SingletonDefinition>
       <ObjectName>SamplerSettingsSingleton</ObjectName>
       <Children>
-        <Template src="skins:LateNightMinPASS/helpers/skin_settings_samplers.xml"/>
+        <Template src="skins:LateNight/helpers/skin_settings_samplers.xml"/>
       </Children>
     </SingletonDefinition>
 
@@ -432,7 +432,7 @@
       <SizePolicy>me,me</SizePolicy>
       <Children>
 
-        <Template src="skins:LateNightMinPASS/toolbar.xml"/>
+        <Template src="skins:LateNight/toolbar.xml"/>
 
         <!-- regular/maximized library  |  skin settings menu -->
         <WidgetGroup>
@@ -460,7 +460,7 @@
                       <Layout>vertical</Layout>
                       <SizePolicy>me,me</SizePolicy>
                       <Children>
-                        <Template src="skins:LateNightMinPASS/waveforms_container.xml"/>
+                        <Template src="skin:waveforms_container.xml"/>
                       </Children>
                       <Connection>
                         <ConfigKey persist="true">[Skin],show_waveforms</ConfigKey>
@@ -486,15 +486,15 @@
                           <Layout>horizontal</Layout>
                           <SizePolicy>me,max</SizePolicy>
                           <Children>
-                            <Template src="skins:LateNightMinPASS/decks/decks_left.xml"/>
-                            <Template src="skins:LateNightMinPASS/mixer.xml"/>
-                            <Template src="skins:LateNightMinPASS/decks/decks_right.xml"/>
+                            <Template src="skins:LateNight/decks/decks_left.xml"/>
+                            <Template src="skins:LateNight/mixer.xml"/>
+                            <Template src="skins:LateNight/decks/decks_right.xml"/>
                           </Children>
                         </WidgetGroup>
 
-                        <Template src="skins:LateNightMinPASS/fx_rack.xml"/>
-                        <Template src="skins:LateNightMinPASS/samplers_rack.xml"/>
-                        <Template src="skins:LateNightMinPASS/mic_aux_rack.xml"/>
+                        <Template src="skins:LateNight/fx_rack.xml"/>
+                        <Template src="skins:LateNight/samplers_rack.xml"/>
+                        <Template src="skins:LateNight/mic_aux_rack.xml"/>
 
                         <SingletonContainer>
                           <ObjectName>LibrarySingleton</ObjectName>
@@ -516,8 +516,8 @@
                       <Layout>horizontal</Layout>
                       <SizePolicy>me,max</SizePolicy>
                       <Children>
-                        <Template src="skins:LateNightMinPASS/decks/decks_left_mini.xml"/>
-                        <Template src="skins:LateNightMinPASS/decks/decks_right_mini.xml"/>
+                        <Template src="skins:LateNight/decks/decks_left_mini.xml"/>
+                        <Template src="skins:LateNight/decks/decks_right_mini.xml"/>
                       </Children>
                       <Connection>
                         <ConfigKey persist="true">[LateNight],max_lib_show_decks</ConfigKey>
@@ -533,7 +533,7 @@
 
               </Children>
             </WidgetStack>
-            <Template src="skins:LateNightMinPASS/skin_settings.xml"/>
+            <Template src="skins:LateNight/skin_settings.xml"/>
 
           </Children>
         </WidgetGroup><!-- regular/maximized library + skin settings menu -->
